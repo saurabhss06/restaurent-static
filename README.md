@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# Security Camera Service - Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive React application built with Create React App, Tailwind CSS, and shadcn/ui components.
 
-## Available Scripts
+## 🚀 Quick Start
 
-In the project directory, you can run:
+### Prerequisites
+- Node.js 16+ 
+- Yarn package manager
 
-### `npm start`
+### Local Development
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+1. Install dependencies:
+```bash
+yarn install
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+2. Start the development server:
+```bash
+yarn start
+```
 
-### `npm test`
+The app will be available at `http://localhost:3000`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Build for Production
 
-### `npm run build`
+```bash
+yarn build
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🌐 Vercel Deployment
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+This project is optimized for Vercel deployment.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Deploy to Vercel
 
-### `npm run eject`
+1. **Using Vercel CLI:**
+```bash
+npm i -g vercel
+vercel
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+2. **Using GitHub Integration:**
+   - Push your code to GitHub
+   - Import the repository in Vercel dashboard
+   - Vercel will automatically detect the configuration from `vercel.json`
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Environment Variables
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+If your app requires environment variables, add them in the Vercel dashboard:
+- Go to Project Settings → Environment Variables
+- Add variables prefixed with `REACT_APP_`
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📁 Project Structure
 
-## Learn More
+```
+/
+├── public/          # Static assets
+├── src/
+│   ├── components/  # React components
+│   ├── pages/       # Page components
+│   ├── hooks/       # Custom React hooks
+│   ├── lib/         # Utility functions
+│   ├── App.js       # Main app component
+│   └── index.js     # Entry point
+├── plugins/         # CRACO plugins
+├── package.json     # Dependencies
+├── vercel.json      # Vercel configuration
+├── tailwind.config.js
+└── craco.config.js  # Create React App configuration
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🛠️ Tech Stack
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **React** 18.2.0
+- **React Router** v7
+- **Tailwind CSS** - Utility-first CSS framework
+- **shadcn/ui** - Re-usable components built with Radix UI
+- **Framer Motion** - Animation library
+- **CRACO** - Create React App Configuration Override
 
-### Code Splitting
+## 📦 Key Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- Modern, responsive UI with Tailwind CSS
+- Component library with shadcn/ui
+- Smooth page transitions with Framer Motion
+- React Router for navigation
+- Form handling with React Hook Form
+- Type-safe forms with Zod validation
 
-### Analyzing the Bundle Size
+## 🔧 Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Tailwind CSS
+Configuration can be found in `tailwind.config.js`
 
-### Making a Progressive Web App
+### CRACO Configuration
+Custom webpack configuration in `craco.config.js` includes:
+- Path aliases (`@` for `/src`)
+- Optional hot reload disable
+- Optional visual editing features
+- Optional health check endpoints
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Vercel Configuration
+`vercel.json` is pre-configured with:
+- Framework detection (Create React App)
+- Build and install commands
+- Output directory settings
+- Environment variables
 
-### Advanced Configuration
+## 📝 Scripts
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- `yarn start` - Start development server
+- `yarn build` - Build for production
+- `yarn test` - Run tests
 
-### Deployment
+## 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
