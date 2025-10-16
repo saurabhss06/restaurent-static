@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Testing
+coverage/
+
+# Development
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+tests/
+test_result.md
+
+# Documentation (optional - remove if you want README in deployment)
+README.md
+
+# Python files (not needed for frontend)
+__pycache__/
+*.py
+*.pyc
+
+# Other
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
