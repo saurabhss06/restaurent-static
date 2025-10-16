@@ -1,0 +1,11 @@
+{
+  "name": "watchyou-services",
+  "private": true,
+  "workspaces": [],
+  "scripts": {
+    "prebuild": "yarn --cwd frontend install --frozen-lockfile || yarn --cwd frontend install",
+    "build": "yarn --cwd frontend build",
+    "start": "yarn --cwd frontend start",
+    "test": "yarn --cwd frontend test"
+  }
+}
