@@ -264,7 +264,7 @@ function App() {
               <span className="text-xl font-display font-bold">Spice Heritage</span>
             </div>
             <p className="text-gray-400 text-center md:text-right">
-              © 2024 Spice Heritage. All rights reserved. | Crafted with love and spices
+              © 2025 Spice Heritage. All rights reserved. | Crafted with love and spices
             </p>
           </div>
         </div>
