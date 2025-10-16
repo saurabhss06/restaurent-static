@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ChefHat, MapPin, Clock, Phone, Mail, Star, Utensils, Leaf, Award } from 'lucide-react';
+import { ChefHat, MapPin, Clock, Phone, Star, Utensils, Leaf, Award } from 'lucide-react';
 
 function App() {
   const [scrolled, setScrolled] = useState(false);
