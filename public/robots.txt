@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://watchyou.in/sitemap.xml
-
-# Disallow common dev endpoints
-Disallow: /api/
