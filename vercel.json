@@ -1,8 +1,10 @@
 {
   "version": 2,
   "framework": "create-react-app",
-  "installCommand": "yarn --cwd frontend install --frozen-lockfile",
-  "buildCommand": "yarn --cwd frontend build && rm -rf build && cp -r frontend/build build",
+  "buildCommand": "yarn build",
   "outputDirectory": "build",
-  "env": { "CI": "false" }
+  "installCommand": "yarn install",
+  "env": {
+    "CI": "false"
+  }
 }
